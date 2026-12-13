@@ -1,0 +1,7 @@
+# One single-node Kafka broker in KRaft mode (Kafka's own consensus - no ZooKeeper needed).
+# The official apache/kafka image is already configured for a single node and
+# advertises itself as localhost:9092, so no extra settings are required.
+services:
+  kafka:
+    image: apache/kafka:3.9.0
+    ports: ["9092:9092"]

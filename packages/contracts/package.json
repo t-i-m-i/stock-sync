@@ -1,0 +1,16 @@
+{
+  "name": "@stock-sync/contracts",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src test",
+    "test": "bun --bun vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
